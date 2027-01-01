@@ -19,7 +19,7 @@
     "fflate": "0.8.3",
     "h3-js": "^4.2.1",
     "hyparquet": "1.32.0",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "pdfjs-dist": "6.2.108",
     "resend": "^4",
     "satellite.js": "^6.0.2",
@@ -28,7 +28,7 @@
     "tsx": "^4.21.0",
     "undici": "^8.12.3",
     "web-push": "^3.6.7",
-    "ws": "^8.23.1",
+    "ws": "^8.23.4",
     "yaml": "^2.8.3"
   },
   "overrides": {
